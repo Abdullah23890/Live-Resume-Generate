@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live CV Generator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-dark">
+
+    <div class="container">
+        <div class="row pt-5 py-4">
+            <div class="col-12 text-center fs-3 fw-bold text-warning">
+                CV Desk By Abdullah Khan
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row pt-3 py-4">
+            <div class="col-12 text-end">
+                <button class="btn btn-primary" onclick="window.print()">
+                    Print
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-4 col-form shadow pt-3 py-4">
+                <div class="col-12">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" oninput="updateCV()" class="form-control" placeholder="Enter Name">
+                </div>
+                <div class="col-12">
+                    <label for="name">Tagline</label>
+                    <input type="text" id="tagline" oninput="updateCV()" class="form-control" placeholder="Enter Tag Line">
+                </div>
+                <div class="col-12">
+                    <label for="name">Email</label>
+                    <input type="text" id="email" oninput="updateCV()" class="form-control" placeholder="Enter Email">
+                </div>
+                <div class="col-12">
+                    <label for="name">Phone Number</label>
+                    <input type="tel" id="phone" class="form-control" oninput="updateCV()" placeholder="Enter Phone">
+                </div>
+                <div class="col-12">
+                    <label for="name">Father Name</label>
+                    <input type="text" id="fname" class="form-control" oninput="updateCV()" placeholder="Enter Father Name">
+                </div>
+                <div class="col-12">
+                    <label for="name">Date Of Birth</label>
+                    <input type="date" id="dateofbirth" class="form-control" oninput="updateCV()">
+                </div>
+                <div class="col-12">
+                    <label for="name">CNIC</label>
+                    <input type="number" id="cnic" class="form-control" oninput="updateCV()" placeholder="Enter CNIC Number">
+                </div>                
+                <div class="col-12">
+                    <label for="name">Marital Status</label>
+                    <input type="text" id="maritalstatus" class="form-control" oninput="updateCV()" placeholder="Enter Marital Status">
+                </div>
+                <div class="text-start fs-4 ps-2 text-light pt-4">
+                   2 - Objective <hr>
+                </div>
+                <div class="col-12">
+                    <label for="name">Object</label>
+                    <textarea id="objective" class="form-control" oninput="updateCV()"></textarea>
+                </div>
+                <div class="text-start fs-4 ps-2 text-light pt-4">
+                   3 - Qualification <hr>
+                </div>
+                    <div class="col-12">
+                    <label for="name">Qualification</label>
+                    <input type="text" id="qualification1" class="form-control" oninput="updateCV()" placeholder="Enter Qualification">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Start Year</label>
+                        <input type="number" id="qualification1startyear" oninput="updateCV()" class="form-control" placeholder="Enter Start Year">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Complete Year</label>
+                        <input type="number" id="qualification1completeyear" oninput="updateCV()" class="form-control" placeholder="Enter Complete Year / Countinue">
+                    </div>
+                     <div class="col-12">
+                        <label for="year">School Name</label>
+                        <input type="text" id="qualification1school" oninput="updateCV()" class="form-control" placeholder="Enter School Name">
+                    </div>
+                    <hr class="text-light">
+                    <div class="col-12">
+                    <label for="name">Qualification</label>
+                    <input type="text" id="qualification2" class="form-control" oninput="updateCV()" placeholder="Enter Qualification">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Start Year</label>
+                        <input type="number" id="qualification2startyear" oninput="updateCV()" class="form-control" placeholder="Enter Start Year">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Complete Year</label>
+                        <input type="text" id="qualification2completeyear" oninput="updateCV()" class="form-control" placeholder="Enter Complete Year / Countinue">
+                    </div>
+                     <div class="col-12">
+                        <label for="year">School Name</label>
+                        <input type="text" id="qualification2school" oninput="updateCV()" class="form-control" placeholder="Enter School Name">
+                    </div>
+                    <div class="text-start fs-4 ps-2 text-light pt-4">
+                   4 - Skills <hr>
+                </div>
+                    <div class="col-12">
+                    <label for="name">Skill Name</label>
+                    <input type="text" id="skill1" class="form-control" oninput="updateCV()" placeholder="Enter Skill">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Skill Name</label>
+                        <input type="text" id="skill2" class="form-control" oninput="updateCV()" placeholder="Enter Skill">
+                    </div>
+                     <div class="col-12">
+                        <label for="year">Skill Name</label>
+                        <input type="text" id="skill3" class="form-control" oninput="updateCV()" placeholder="Enter Skill">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Skill Name</label>
+                        <input type="text" id="skill4" class="form-control" oninput="updateCV()" placeholder="Enter Skill">
+                    </div>
+                    <div class="col-12">
+                        <label for="year">Skill Name</label>
+                        <input type="text" id="skill5" class="form-control" oninput="updateCV()" placeholder="Enter Skill">
+                    </div>
+                    <div class="text-start fs-4 ps-2 text-light pt-4">
+                   5 - Work Experience <hr>
+                </div>
+                <div class="col-12">
+                    <label for="company">Role</label>
+                    <input type="text" id="experiencerole1" class="form-control" oninput="updateCV()" placeholder="Enter Role">
+                </div>
+                <div class="col-12">
+                    <label for="company">Company</label>
+                    <input type="text" id="experiencecompany1" class="form-control" oninput="updateCV()" placeholder="Enter Company Name">
+                </div>
+                <div class="col-12">
+                    <label for="company">Experience Year</label>
+                    <input type="text" id="experienceyear1" class="form-control" oninput="updateCV()" placeholder="Enter Experience Year">
+                </div>
+                <hr class="text-light">
+                    <div class="col-12">
+                    <label for="company">Role</label>
+                    <input type="text" id="experiencerole2" class="form-control" oninput="updateCV()" placeholder="Enter Role">
+                </div>
+                <div class="col-12">
+                    <label for="company">Company</label>
+                    <input type="text" id="experiencecompany2" class="form-control" oninput="updateCV()" placeholder="Enter Company Name">
+                </div>
+                <div class="col-12">
+                    <label for="company">Experience Year</label>
+                    <input type="text" id="experienceyear2" class="form-control" oninput="updateCV()" placeholder="Enter Experience Year">
+                </div>
+                <div class="text-start fs-4 ps-2 text-light pt-4">
+                   6 - Certificates <hr>
+                </div>
+                <div class="col-12">
+                    <label for="company">Certificate Name</label>
+                    <input type="text" id="certificate1" class="form-control" oninput="updateCV()" placeholder="Enter Certificate Name">
+                </div>
+                <div class="col-12">
+                    <label for="company">Certificate Name</label>
+                    <input type="text" id="certificate2" class="form-control" oninput="updateCV()" placeholder="Enter Certificate Name">
+                </div>
+                <div class="col-12">
+                    <label for="company">Certificate Name</label>
+                    <input type="text" id="certificate3" class="form-control" oninput="updateCV()" placeholder="Enter Certificate Name">
+                </div>
+                </div>
+            <div class="col-12 col-md-8 col-cv bg-light cv-print">
+                  <div class="text-center">
+                    <div id="cvname" class="text-dark fs-3 fw-bold pt-2 text-dark"></div>
+                    <div id="cvtagline" class="text-dark pt-1 text-center"></div>
+                <hr>
+                <div class="container">
+                    <div class="row">
+                    <div class="col-5">
+                        <div class="fs-4 fw-bold text-start ps-3 py-2 text-start">Personal Information</div>
+                        <div id="cvfname" class="fs-6 pt-1 ps-3 text-start"></div>
+                        <div id="cvcnic" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvdateofbirth" class="fs-6 pt-1 ps-3 text-start"></div>
+                        <div id="cvphone" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvemail" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvmaritalstatus" class="fs-6 pt-1 ps-3 text-start"></div>
+                    </div>
+                    <div class="col-7">
+                        <div class="fs-4 fw-bold py-2 text-center">Object</div>
+                        <div id="cvobjective"></div>
+                    </div>
+                    </div>
+                    <div class="container">
+                    <div class="row pt-3">
+                    <div class="col-5">
+                        <div class="fs-4 py-3 fw-bold text-start ps-3 text-start">Skill</div>
+                        <div id="cvskill1" class="fs-6 pt-1 ps-3 text-start"></div>
+                        <div id="cvskill2" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvskill3" class="fs-6 pt-1 ps-3 text-start"></div>
+                        <div id="cvskill4" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvskill5" class="fs-6 ps-3 pt-1 text-start"></div>
+                    </div>
+                    <div class="col-7">
+                        <div class="fs-4 fw-bold text-center py-3">Qualification</div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div id="cvqualification1"></div>
+                            <div class="d-flex">  
+                            <div id="cvqualification1startyear"></div>
+                            <div id="cvqualification1completeyear" class="ms-2"></div>
+                            </div>
+                        </div>
+                        <div id="cvqualification1school" class="text-start pt-2"></div>
+                        <br>
+                         <div class="d-flex align-items-center justify-content-between">
+                            <div id="cvqualification2"></div>
+                            <div class="d-flex">  
+                            <div id="cvqualification2startyear"></div>
+                            <div id="cvqualification2completeyear" class="ms-2"></div>
+                            </div>
+                        </div>
+                        <div id="cvqualification2school" class="text-start pt-2"></div>
+                    </div>
+                    </div>                </div>
+                    <div class="container">
+                    <div class="row pt-3">
+                    <div class="col-5">
+                        <div class="fs-4 py-3 fw-bold text-start ps-3 text-start">Certificate</div>
+                        <div id="cvcertificate1" class="fs-6 pt-1 ps-3 text-start"></div>
+                        <div id="cvcertificate2" class="fs-6 ps-3 pt-1 text-start"></div>
+                        <div id="cvcertificate3" class="fs-6 pt-1 ps-3 text-start"></div>
+                    </div>
+                    <div class="col-7">
+                        <div class="fs-4 fw-bold text-center py-3">Work Experience</div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div id="cvexperiencerole1"></div>
+                            <div class="d-flex">  
+                            <div id="cvexperienceyear1" class="ms-2"></div>
+                            </div>
+                        </div>
+                        <div id="cvexperiencecompany1" class="text-start pt-2"></div>
+                        <br>
+                         <div class="d-flex align-items-center justify-content-between">
+                            <div id="cvexperiencerole2"></div>
+                            <div class="d-flex">  
+                            <div id="cvexperienceyear2" class="ms-2"></div>
+                            </div>
+                        </div>
+                        <div id="cvexperiencecompany2" class="text-start pt-2"></div>
+                    </div>
+                    </div>
+                    </div>
+
+    </div>
+    </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

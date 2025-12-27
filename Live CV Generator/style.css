@@ -1,0 +1,27 @@
+ label{
+            color:white;
+            margin-top:10px;
+            margin-bottom:5px;
+        }
+        @media print {
+
+  /* sab kuch hide */
+  body * {
+    visibility: hidden;
+  }
+
+  /* sirf CV preview show */
+  .cv-print, .cv-print * {
+    visibility: visible;
+  }
+
+  /* CV ko page pe fit karo */
+  .cv-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+}
+
